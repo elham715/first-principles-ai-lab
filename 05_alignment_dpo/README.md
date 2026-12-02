@@ -11,9 +11,9 @@ Direct preference optimization and supervised alignment fundamentals.
 
 $$\mathcal{L}_{\text{DPO}}(\pi_\theta; \pi_{\text{ref}}) = -\mathbb{E}_{(x, y_w, y_l)} \left[ \log \sigma \left( \beta \log \frac{\pi_\theta(y_w|x)}{\pi_{\text{ref}}(y_w|x)} - \beta \log \frac{\pi_\theta(y_l|x)}{\pi_{\text{ref}}(y_l|x)} \right) \right]$$
 
-## Planned Files
+## Implemented Files
 
 | File | Description | Status |
 |---|---|---|
-| `dpo_loss.py` | Closed-form DPO loss comparing policy and reference log-probabilities | Planned |
-| `toy_dpo_training.py` | Pairwise preference optimization loop on synthetic data | Planned |
+| `dpo_loss.py` | Closed-form DPO loss comparing policy and reference log-probabilities | Done |
+| `toy_dpo_training.py` | Pairwise preference optimization loop on synthetic data | Done |

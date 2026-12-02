@@ -18,12 +18,12 @@ From-scratch components for modern autoregressive Transformer decoders.
 * **SwiGLU:**
   $$\text{SwiGLU}(x) = (x W_1 \odot \text{silu}(x W_3)) W_2$$
 
-## Planned Files
+## Implemented Files
 
 | File | Description | Status |
 |---|---|---|
-| `scaled_dot_product_attention.py` | Multi-head and grouped-query attention with causal masking | Planned |
-| `rotary_position_embedding.py` | 2D complex rotation embeddings (RoPE) on queries and keys | Planned |
-| `rmsnorm.py` | Root mean square layer normalization | Planned |
-| `swiglu_ffn.py` | Swish-gated feed-forward block | Planned |
-| `modern_transformer_decoder.py` | Full causal decoder combining the components above | Planned |
+| `scaled_dot_product_attention.py` | Multi-head and grouped-query attention with causal masking | Done |
+| `rotary_position_embedding.py` | 2D complex rotation embeddings (RoPE) on queries and keys | Done |
+| `rmsnorm.py` | Root mean square layer normalization | Done |
+| `swiglu_ffn.py` | Swish-gated feed-forward block | Done |
+| `modern_transformer_decoder.py` | Full causal decoder combining the components above | Done |

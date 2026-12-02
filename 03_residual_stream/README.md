@@ -13,9 +13,9 @@ Experiments on identity skip connections, gradient variance across depth, and Pr
 
 $$x_{l+1} = x_l + F(x_l) \implies \frac{\partial \mathcal{L}}{\partial x_l} = \frac{\partial \mathcal{L}}{\partial x_L}\left(I + \sum_{k=l}^{L-1} \frac{\partial F_k}{\partial x_l}\right)$$
 
-## Planned Files
+## Implemented Files
 
 | File | Description | Status |
 |---|---|---|
-| `pre_vs_post_ln_analysis.py` | Gradient norm tracking across depth comparing Pre-LN and Post-LN | Planned |
-| `ensemble_path_analysis.py` | Layer-dropping sensitivity test reproducing Veit et al. (2016) | Planned |
+| `pre_vs_post_ln_analysis.py` | Gradient norm tracking across depth comparing Pre-LN and Post-LN | Done |
+| `ensemble_path_analysis.py` | Layer-dropping sensitivity test reproducing Veit et al. (2016) | Done |

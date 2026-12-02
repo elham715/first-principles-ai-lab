@@ -14,9 +14,9 @@ $$W = W_0 + \Delta W = W_0 + \frac{\alpha}{r} B A, \quad B \in \mathbb{R}^{d_{\t
 
 Initializing $A \sim \mathcal{N}(0, \sigma^2)$ and $B = 0$ keeps $\Delta W = 0$ at step 0.
 
-## Planned Files
+## Implemented Files
 
 | File | Description | Status |
 |---|---|---|
-| `lora_linear.py` | Linear wrapper with frozen $W_0$ and trainable rank-$r$ factors $B, A$ | Planned |
-| `zero_init_adapter.py` | Zero-initialized gated attention adapter | Planned |
+| `lora_linear.py` | Linear wrapper with frozen $W_0$ and trainable rank-$r$ factors $B, A$ | Done |
+| `zero_init_adapter.py` | Zero-initialized gated attention adapter | Done |

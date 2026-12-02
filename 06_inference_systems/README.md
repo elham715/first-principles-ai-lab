@@ -11,9 +11,9 @@ Memory-efficient KV caching and draft-target speculative verification.
 
 $$\text{Accept } x_{n+i} \text{ with probability } \min\left(1, \frac{p_{\text{target}}(x_{n+i}|x_{<n+i})}{q_{\text{draft}}(x_{n+i}|x_{<n+i})}\right)$$
 
-## Planned Files
+## Implemented Files
 
 | File | Description | Status |
 |---|---|---|
-| `paged_kv_cache.py` | Block-based KV cache avoiding repeated tensor reallocation | Planned |
-| `speculative_decoder.py` | Draft generation and parallel target verification | Planned |
+| `paged_kv_cache.py` | Block-based KV cache avoiding repeated tensor reallocation | Done |
+| `speculative_decoder.py` | Draft generation and parallel target verification | Done |
